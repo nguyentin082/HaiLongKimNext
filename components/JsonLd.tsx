@@ -10,9 +10,9 @@ export default function JsonLd() {
     url: SITE_URL,
     logo: {
       '@type': 'ImageObject',
-      url: `${SITE_URL}/icon.svg`,
-      width: 566,
-      height: 622,
+      url: `${SITE_URL}/icon-512x512.png`,
+      width: 512,
+      height: 512,
     },
     image: `${SITE_URL}/hero-bg.jpg`,
     description:
